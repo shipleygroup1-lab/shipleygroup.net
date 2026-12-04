@@ -1,4 +1,4 @@
-!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
 <!-- Google tag (Analytics) -->
@@ -12,7 +12,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shipley Group, Inc. | Facilities Support &amp; Maintenance | Myrtle Beach, SC</title>
 <link rel="canonical" href="https://shipleygroup.net/">
-<meta name="description" content="Shipley Group, Inc. is a woman-owned small business in Myrtle Beach, South Carolina providing facilities support, maintenance, repair, light construction and supply services to government agencies.">
+<meta name="description" content="Shipley Group, Inc. is a woman-owned business in Myrtle Beach, South Carolina providing facilities support, maintenance, repair, light construction and supply services to government agencies.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -66,6 +66,11 @@
   .cform input,.cform textarea{display:block;width:100%;margin-top:4px;padding:10px;border:1px solid #a9aeb1;border-radius:4px;font:inherit;font-weight:400}
   .cform button{border:0;cursor:pointer;background:var(--gold);margin-top:4px}
   footer{background:var(--navy);color:#cfd9e3;padding:28px 0;font-size:14px}
+  .idstrip{background:var(--soft);border-bottom:1px solid var(--line);font-size:14px;color:var(--ink)}
+  .idstrip .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;padding-top:10px;padding-bottom:10px}
+  .idstrip b{color:var(--navy)}
+  .card .naics{margin-top:10px;font-size:13px;color:var(--navy);font-weight:600}
+  .cs-link{font-weight:700}
   @media (max-width:720px){
     h1{font-size:30px}
     .two{grid-template-columns:1fr}
@@ -83,30 +88,62 @@
       <a href="#capabilities">Capabilities</a>
       <a href="#naics">NAICS</a>
       <a href="#company">Company Data</a>
+      <a href="#teaming">Teaming</a>
       <a href="#contact">Contact</a>
+      <a href="capability-statement.html">Capability Statement</a>
     </nav>
   </div>
   <div class="wrap hero">
-    <span class="tag">Woman-Owned Small Business &middot; South Carolina</span>
+    <span class="tag">Woman-Owned &middot; South Carolina</span>
     <h1>Facilities support, maintenance and supply for government agencies.</h1>
     <p class="lead">Shipley Group, Inc. helps federal, state and local agencies keep their buildings and grounds working: dependable maintenance, repair, light construction and supply, from a responsive small business based in Myrtle Beach, SC.</p>
     <a class="btn" href="#contact">Contact Us</a>
     <a class="btn ghost" href="#capabilities">Our Capabilities</a>
+    <a class="btn ghost" href="capability-statement.html">Capability Statement</a>
   </div>
 </header>
+
+<!-- Identifier strip. When SAM.gov registration is active:
+     TODO Tom: replace "pending" with the real UEI (12 characters) and CAGE (5 characters).
+     TODO Tom: once SAM is active, change "SAM.gov registration in progress" to "SAM.gov: Active" (only when true).
+     TODO Tom: add SBA WOSB certification here only after SBA approves it. -->
+<div class="idstrip" aria-label="Federal identifiers">
+  <div class="wrap">
+    <span><b>Primary NAICS:</b> 561210</span>
+    <span><b>SAM.gov:</b> registration in progress</span>
+    <span><b>UEI:</b> pending</span>
+    <span><b>CAGE:</b> pending</span>
+  </div>
+</div>
 
 <section id="capabilities">
   <div class="wrap">
     <h2>Core Capabilities</h2>
     <p class="sub">What we deliver for agency and prime-contractor customers.</p>
     <div class="grid">
-      <div class="card"><h3>Facilities Support Services</h3><p>Day-to-day facility support and upkeep for government buildings and campuses.</p></div>
-      <div class="card"><h3>Building Maintenance &amp; Repair</h3><p>General maintenance, repairs, finish work and punch-list items, on schedule.</p></div>
-      <div class="card"><h3>Light Construction &amp; Renovation</h3><p>Interior and exterior improvements, remodels and specialty trade work.</p></div>
-      <div class="card"><h3>Hardware &amp; Supply</h3><p>Sourcing and delivery of building hardware, fixtures and related materials.</p></div>
+      <div class="card"><h3>Facilities Support Services</h3><p>Day-to-day facility support and upkeep for government buildings and campuses.</p><p class="naics">NAICS 561210 (primary)</p></div>
+      <div class="card"><h3>Building Maintenance &amp; Repair</h3><p>General maintenance, repairs, finish work and punch-list items, on schedule.</p><p class="naics">NAICS 238390, 238990</p></div>
+      <div class="card"><h3>Light Construction &amp; Renovation</h3><p>Interior and exterior improvements, remodels and specialty trade work.</p><p class="naics">NAICS 236220, 236118</p></div>
+      <div class="card"><h3>Hardware &amp; Supply</h3><p>Sourcing and delivery of building hardware, fixtures and related materials.</p><p class="naics">NAICS 332510, 339999</p></div>
+    </div>
+    <!-- TODO Tom: confirm the NAICS-to-service mapping above matches what you will list in SAM.gov. -->
+  </div>
+</section>
+
+<!-- ============ HIDDEN UNTIL FILLED: REPRESENTATIVE PROJECTS ============
+     TODO Tom: add 3-6 REAL jobs the team has done. Label them honestly
+     (commercial / residential / subcontract) - do not call them federal unless they were.
+     Do not uncomment until at least 3 real projects with permission to list are ready.
+<section id="projects">
+  <div class="wrap">
+    <h2>Representative Projects</h2>
+    <p class="sub">Work our team has completed.</p>
+    <div class="grid">
+      <div class="card"><h3>[Project name]</h3><span class="role">[Client type] &middot; [City, State] &middot; [Year]</span><p>[Scope in one or two sentences.]</p></div>
     </div>
   </div>
 </section>
+====================================================================== -->
 
 <section class="soft">
   <div class="wrap two">
@@ -126,6 +163,15 @@
         <div class="card"><h3>Angel Tompkins</h3><span class="role">CEO &amp; President</span><p>Leads company strategy, finances, contracting and hiring. Primary point of contact for agencies.</p></div>
         <div class="card"><h3>Tom Shipley</h3><span class="role">COO &amp; Vice President</span><p>Runs field operations, logistics and project management.</p></div>
       </div>
+      <!-- ============ HIDDEN UNTIL FILLED: LEADERSHIP BIOS ============
+           TODO Tom: write 3-4 true sentences each for Angel and Tom (background, years in the trades,
+           real licenses/certs held personally, training). Add a headshot if wanted.
+           Then replace the short <p> text in the two cards above with the bio. Example layout:
+      <div class="card"><h3>Angel Tompkins</h3><span class="role">CEO &amp; President</span>
+        <p>[Bio: background, experience, role at Shipley Group.]</p></div>
+      <div class="card"><h3>Tom Shipley</h3><span class="role">COO &amp; Vice President</span>
+        <p>[Bio: field experience, crews run, trade background.]</p></div>
+      ================================================================ -->
     </div>
   </div>
 </section>
@@ -157,9 +203,46 @@
         <dt>Business type</dt><dd>Small business, woman-owned (51%)</dd>
         <dt>Entity</dt><dd>South Carolina corporation, est. 2025</dd>
         <dt>Location</dt><dd>Myrtle Beach, South Carolina</dd>
-        <dt>Service area</dt><dd>South Carolina and nationwide</dd>
-        <dt>UEI / CAGE</dt><dd>SAM.gov registration in progress</dd>
+        <!-- TODO Tom: confirm service area (counties below; add a drive radius if you want one) -->
+        <dt>Service area</dt><dd>Horry, Georgetown, Florence and Charleston counties (SC), Brunswick County (NC), and surrounding areas</dd>
+        <dt>Primary NAICS</dt><dd>561210 Facilities Support Services</dd>
+        <!-- TODO Tom: replace with real UEI and CAGE once SAM.gov registration is active -->
+        <dt>UEI</dt><dd>Pending (SAM.gov registration in progress)</dd>
+        <dt>CAGE</dt><dd>Pending (SAM.gov registration in progress)</dd>
+        <dt>Capability statement</dt><dd><a class="cs-link" href="capability-statement.html">View / print capability statement</a></dd>
       </dl>
+    </div>
+    <!-- ============ HIDDEN UNTIL FILLED: LICENSES, INSURANCE & BONDING ============
+         TODO Tom: list ONLY credentials held by Shipley Group, Inc. itself.
+         (SC Specialty Contractor #63242 belongs to Simply Crafted Construction LLC - do NOT list it here.)
+         Add as extra rows in the Company Data list above, e.g.:
+        <dt>SC license</dt><dd>[Type and number, Shipley Group, Inc.]</dd>
+        <dt>Insurance</dt><dd>General liability and workers' comp [carrier, limits if you want them shown]</dd>
+        <dt>Bonding</dt><dd>[Surety name / single and aggregate capacity]</dd>
+         =========================================================================== -->
+  </div>
+</section>
+
+<!-- ============ HIDDEN UNTIL FILLED: PHOTO GALLERY ============
+     TODO Tom: add real photos of your crews / finished work (with owner permission).
+     Save to an /img folder, keep each under ~300 KB, write a one-line caption for each.
+<section id="gallery">
+  <div class="wrap">
+    <h2>Our Work</h2>
+    <p class="sub">Photos from the field.</p>
+    <div class="grid">
+      <figure class="card" style="margin:0"><img src="img/[photo].jpg" alt="[what the photo shows]" style="width:100%;border-radius:6px" loading="lazy"><figcaption>[Caption]</figcaption></figure>
+    </div>
+  </div>
+</section>
+============================================================ -->
+
+<section id="teaming">
+  <div class="wrap">
+    <h2>Teaming &amp; Subcontracting</h2>
+    <p class="sub">Primes and partners: we're open to teaming and subcontracting.</p>
+    <div class="card">
+      <p>If you are a prime contractor or partner looking for a responsive small business for facilities support, maintenance and repair, light construction or supply work, we'd like to hear from you. <a href="#contact">Contact us</a> or <a href="capability-statement.html">view our capability statement</a>.</p>
     </div>
   </div>
 </section>
@@ -175,6 +258,7 @@
         <dt>Operations</dt><dd><a href="tel:+18432742359">(843) 274-2359</a></dd>
         <dt>Address</dt><dd>214 Double Eagle Dr, Unit 16<br>Myrtle Beach, SC 29575</dd>
       </dl>
+      <p style="margin-top:20px"><a class="cs-link" href="capability-statement.html">Download capability statement</a><br><span style="color:var(--muted);font-size:14px">Opens a one-page version you can print or save as PDF.</span></p>
     </div>
     <div class="card">
       <h3>Send us a message</h3>
